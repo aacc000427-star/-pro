@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>台灣天氣 Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+</head>
+
+<body>
+
+<div id="map"></div>
+
+<div class="glass" id="glass">
+
+<h2>🌤 台灣天氣 Pro</h2>
+
+<select id="city"></select>
+
+<div class="buttons">
+<button onclick="getWeather()">查詢</button>
+<button onclick="zoomIn()">➕</button>
+<button onclick="zoomOut()">➖</button>
+<button onclick="toggleDark()">🌙</button>
+</div>
+
+<div class="temp" id="temp">--°</div>
+
+<div class="info" id="wind">💨 --</div>
+<div class="info" id="humidity">💧 --</div>
+
+<div class="info" id="sunrise">🌅 --</div>
+<div class="info" id="sunset">🌇 --</div>
+
+<div id="forecast" class="forecast"></div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<script src="script.js"></script>
+<div class="info" id="updateTime">
+🕒 更新中...
+</div>
+
+</body>
+</html>
